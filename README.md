@@ -9,7 +9,7 @@ The agent connects to an orchestrator via TCP, receives probing directives, exec
 **Retina Architecture:**
 - **PD source**: Produces probing directives (PDs) as JSONL files: the
   [Generator](https://github.com/dioptra-io/retina-generator) or the
-  [retina-tools](https://github.com/dioptra-io/retina-tools) pipeline for
+  [retina-iris-pds](https://github.com/dioptra-io/retina-iris-pds) pipeline for
   Iris-derived directives
 - **[Orchestrator](https://github.com/dioptra-io/retina-orchestrator)**: Loads PD files,
   distributes directives to agents, collects forwarding info elements (FIEs)
